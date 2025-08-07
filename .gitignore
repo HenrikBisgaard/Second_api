@@ -26,3 +26,8 @@ env/
 
 # Local git configuration
 .gitconfig
+
+# User-specific configuration, cache, and state from Cloud Shell
+.config/
+.cache/
+.docker/
